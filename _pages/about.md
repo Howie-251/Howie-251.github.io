@@ -19,9 +19,18 @@ I am currently working on LLM-powered assistant evaluation and RLHF-style reward
 
 ## Experiences
 
+**MiniMax**  
+*Pretrain Group*  
+*Aug. 2026 - Present*
+
+- **Pretrain Benchmark**: rewrote post-training benchmark traces into step- and atomic-granularity evaluations to improve pretrain-posttrain correlation; step level is multiple-choice, atomic level scores thinking and key results.
+- **Pretrain OOD validation set (code trace)**: converted trace data into atomic continuations to provide a loss signal for downstream agentic coding during pretraining, scoring only the tokens of core snippets.
+- **Data pipeline**: rebuilt the small-source pipeline, delivering **607.33B** pure-text tokens in total and recovering/adding **500B+** tokens (**>82%** of total output); built a data dashboard comparing data before/after processing and across pipeline versions; added an Agent Review fallback that flags bad cases and issues per-source review reports; proposed MinHash intra-document paragraph deduplication with a general parameter set that is nearly **500x** faster with low false positives.
+- **Scaling law search**: established reliable LR / WD / GBS settings for ladder experiments, and extrapolated from the ladder to guide parameter choices for big runs.
+
 **IBG Marketplace, DiDi**  
-*Algorithm Transaction Strategy, advised by Zihao Lu*  
-*Mar. 2026 - Present*
+*Algorithm Transaction Strategy (CCF Gaia Scholar), advised by Zihao Lu*  
+*Mar. 2026 - Aug. 2026*
 
 - Developed an RLHF-style reward modeling pipeline for personalized order-hold policy optimization in ride-hailing marketplaces.
 - Modeled human reward signals and online feedback as optimizable reward targets, improving order-hold effectiveness while reducing reliance on exhaustive policy search.
@@ -39,14 +48,26 @@ I am currently working on LLM-powered assistant evaluation and RLHF-style reward
 
 ## Publications
 
+**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**  
+*Technical Report*  
+[Technical Report (PDF)](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)
+
 **MiniAppBench: Evaluating the Shift from Text to Interactive HTML Responses in LLM-Powered Assistants**  
 **Zuhao Zhang**, Yuyue Cheng, Yuante Li, Chengyi Zhuang, Linjian Mo, Shuai Li  
 *ICML 2026 Spotlight* (Oral Pending)  
 [Project Page](https://miniappbench.github.io/)
 
-**ERiC: Entropic Risk-aware Inference-in-the-loop Control for Adaptive Seawall Planning**  
+**MathRSI: A Self-Improving Agent Harness for Mathematical Discovery and Proof**  
+*ICML 2027, in submission*  
+[Project Page](https://lisresearchgroup.github.io/math-rsi/)
+
+**ALIGN-HOLD: Experience Alignment for Real-Time Hold Control in Large-Scale Ride-Hailing Matching at DiDi**  
+*KDD 2027*  
+[Paper](https://arxiv.org/pdf/2609.09685)
+
+**ERiC: Entropic Robust Inference-in-the-Loop Control for Irreversible Decisions under Structural Uncertainty**  
 **Zuhao Zhang**, Zhijie Wang, Shuai Li, Meng Jin, Xinbing Wang  
-*Submitted to UAI 2026*
+*AAAI 2027*
 
 <span id="projects" class="home-anchor"></span>
 
@@ -77,6 +98,7 @@ GPA: **4.77/5.00**; Rank: **21/130**
 
 ## Awards
 
+- National Scholarship, Shanghai Jiao Tong University.
 - Top Honors for the Graduation Thesis at Tongji University (**Top 0.2%**).
 - Tongji University Academic Scholarship - First-class, 2024 (**Top 5%**).
 - Tongji University Academic Scholarship - First-class, 2023 (**Top 5%**).
